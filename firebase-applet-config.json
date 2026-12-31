@@ -1,12 +1,12 @@
 {
-  "projectId": "banded-env-4drm3",
-  "appId": "1:681019474868:web:57101f064ddf573fafa8e1",
-  "apiKey": "AIzaSyC0I2VEnEJ1nMVmq3nUbER9poxMhkKhqWo",
-  "authDomain": "banded-env-4drm3.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-qinvestmentsinte-1463499e-c627-429a-865b-dd878538b577",
-  "storageBucket": "banded-env-4drm3.firebasestorage.app",
-  "messagingSenderId": "681019474868",
-  "measurementId": "",
-  "oAuthClientId": "681019474868-j0krovv2it4185gtafhn6aa0t0b8n6n5.apps.googleusercontent.com",
+  "projectId": "qinvestments-london-498fb",
+  "appId": "1:881801890873:web:f3f9a58e04fd0ec148d1e8",
+  "apiKey": "AIzaSyC1Qy-kHVHFwP7LQU_UU0yynVh0V4tEor8",
+  "authDomain": "qinvestments-london-498fb.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "qinvestments-london-498fb.firebasestorage.app",
+  "messagingSenderId": "881801890873",
+  "measurementId": "G-CQ22XGRFX2",
+  "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
