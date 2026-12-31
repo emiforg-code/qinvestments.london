@@ -81,7 +81,7 @@ export const GdprBanner: React.FC = () => {
 
             <div className="p-5 space-y-4 overflow-y-auto text-xs text-slate-600 leading-relaxed">
               <p>
-                Under UK GDPR and PECR, choose how <strong>mols.network</strong>{' '}
+                Under UK GDPR and PECR, choose how <strong>qinvestments.london</strong>{' '}
                 may store preferences and process browser location data.
                 You can update or withdraw consent at any time from the footer.
               </p>

@@ -23,9 +23,9 @@ export const UK_TENANCY_FAQS: UkTenancyFaqItem[] = [
   {
     id: 'faq-1',
     category: 'Tenancy & Notice',
-    question: 'Is there any 6-month or 12-month minimum tenancy term on mols.network?',
+    question: 'Is there any 6-month or 12-month minimum tenancy term on qinvestments.london?',
     answer:
-      'No. In line with England’s Renters’ Rights Act, fixed-term 6-month or 12-month minimum tenancy lock-ins are abolished. Every advertised residential property on mols.network is offered as an Assured Periodic Tenancy (APT) from day one with no minimum term, and every listing is capped at £7,500 pcm (£90,000 per year) to remain within statutory assured tenancy protections.',
+      'No. In line with England’s Renters’ Rights Act, fixed-term 6-month or 12-month minimum tenancy lock-ins are abolished. Every advertised residential property on qinvestments.london is offered as an Assured Periodic Tenancy (APT) from day one with no minimum term, and every listing is capped at £7,500 pcm (£90,000 per year) to remain within statutory assured tenancy protections.',
   },
   {
     id: 'faq-2',
@@ -74,7 +74,7 @@ export const UK_TENANCY_FAQS: UkTenancyFaqItem[] = [
     category: 'Deposits & Rent',
     question: 'Are rental bidding wars or offers above the advertised monthly rent allowed?',
     answer:
-      'No. Every listing must publish a clear, specific asking rent (capped at £7,500 pcm on mols.network), and landlords and letting agents are prohibited from encouraging, inviting, or accepting offers above the advertised monthly rent.',
+      'No. Every listing must publish a clear, specific asking rent (capped at £7,500 pcm on qinvestments.london), and landlords and letting agents are prohibited from encouraging, inviting, or accepting offers above the advertised monthly rent.',
   },
   {
     id: 'faq-9',
@@ -138,7 +138,7 @@ export function buildFaqPageJsonLd(pageUrl: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    name: 'UK Tenancy & Renters’ Rights Act FAQ — mols.network',
+    name: 'UK Tenancy & Renters’ Rights Act FAQ — qinvestments.london',
     url: pageUrl,
     mainEntity: UK_TENANCY_FAQS.map((item) => ({
       '@type': 'Question',

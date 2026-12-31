@@ -1,4 +1,4 @@
-# Security Specification & Payload-First Threat Model (`mols.network`)
+# Security Specification & Payload-First Threat Model (`qinvestments.london`)
 
 ## 1. Data Invariants
 1. **Identity & Email Verification**: Every mutation requires `request.auth != null` and `request.auth.token.email_verified == true`. `ownerUid` on `/agencies/{agencyId}`, `/agencyPrivate/{agencyId}`, and `/listings/{listingId}` must match `request.auth.uid` on create and remain immutable on update.

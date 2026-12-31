@@ -87,7 +87,7 @@ export const HeroSplitListingVisual: React.FC<HeroSplitListingVisualProps> = ({
         <p className="text-xs text-blue-100 mt-1.5 leading-relaxed">
           of the agreed letting fee ·{' '}
           <strong className="text-white">0% platform cut</strong> taken by
-          mols.network
+          qinvestments.london
         </p>
       </div>
     </div>
@@ -267,7 +267,7 @@ export const SplitMathsShowcase: React.FC<SplitMathsShowcaseProps> = ({
       <p className="text-xs sm:text-sm text-blue-100 border-t border-white/15 pt-4 leading-relaxed">
         The introducer&apos;s share is an agreement directly between the two
         agencies.{' '}
-        <strong className="text-white">mols.network takes 0% of any fee</strong>{' '}
+        <strong className="text-white">qinvestments.london takes 0% of any fee</strong>{' '}
         and never holds client rent or commission money.
       </p>
     </div>

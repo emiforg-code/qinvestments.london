@@ -518,7 +518,7 @@ export const PublicPortal: React.FC = () => {
           <div className="space-y-4 sm:space-y-5">
             <div className="max-w-2xl">
               <p className="text-[11px] sm:text-sm tracking-[0.14em] sm:tracking-[0.16em] text-blue-100 font-medium uppercase">
-                mols.network · Multiple Open Listing Service
+                qinvestments.london · Multiple Open Listing Service
               </p>
               <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-medium text-white tracking-tight leading-[1.06] mt-1.5 [text-wrap:balance]">
                 Curated homes to let across the UK

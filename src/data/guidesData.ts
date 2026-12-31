@@ -57,9 +57,9 @@ export const ARTICLE_REFERENCES: GuideReference[] = [
     note: 'UK school network, catchments, and local education reference.',
   },
   {
-    label: 'mols.network',
-    domain: 'mols.network',
-    url: 'https://mols.network/',
+    label: 'qinvestments.london',
+    domain: 'qinvestments.london',
+    url: 'https://qinvestments.london/',
     note: 'Multiple Open Listing Service — compliant UK collaborative lettings network.',
   },
 ];
@@ -100,7 +100,7 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
         bullets: [
           'Check last three years of local authority "last distance offered" tables alongside schoola.uk catchment notes before committing to a street.',
           'Verify whether siblings at partner infant/junior schools qualify under linked-school priority rules.',
-          'Use the live map Schools & Nurseries pin filter on mols.network to inspect nurseries, primaries, and secondaries around any UK postcode.',
+          'Use the live map Schools & Nurseries pin filter on qinvestments.london to inspect nurseries, primaries, and secondaries around any UK postcode.',
         ],
       },
       {
@@ -367,7 +367,7 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
         heading: '01. One Point of Contact Across Multiple Neighbourhoods',
         body: [
           'Searchers relocating across London or between London and Manchester often register with one trusted neighbourhood agent—yet the right property may be held by an independent agency three postcodes away.',
-          'Through mols.network, partner agencies collaborate transparently on shared listings without touching the landlord’s private details or charging the tenant any additional fee.',
+          'Through qinvestments.london, partner agencies collaborate transparently on shared listings without touching the landlord’s private details or charging the tenant any additional fee.',
         ],
       },
     ],

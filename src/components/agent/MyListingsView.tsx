@@ -90,7 +90,7 @@ export const MyListingsView: React.FC = () => {
             {currentAgent.status === 'Suspended'
               ? 'New UK listings cannot be published while your agency status is Suspended. Please contact network compliance.'
               : currentAgent.accountRole === 'landlord'
-              ? 'Private landlords remain confidential and instruct a UK-regulated lead letting agency (with TPO/PRS Redress & Client Money Protection) to market properties directly on mols.network. Use the Landlord Portal to submit or assign instructions.'
+              ? 'Private landlords remain confidential and instruct a UK-regulated lead letting agency (with TPO/PRS Redress & Client Money Protection) to market properties directly on qinvestments.london. Use the Landlord Portal to submit or assign instructions.'
               : 'Under UK lettings legislation, direct UK property marketing requires a UK-registered Property Redress Scheme (TPO/PRS) and Client Money Protection (CMP). As an International Introducing Partner, your agency can immediately search all shared UK homes, book joint viewings, and earn agreed co-broking commission splits by introducing relocating clients.'}
           </p>
           {currentAgent.status !== 'Suspended' && (

@@ -161,7 +161,7 @@ export const LandlordsPortal: React.FC = () => {
       internationalLicenseNo: '',
       hasUkRegulatedBranch: false,
       defaultSplitListing: 50,
-      bio: 'Verified UK Residential Landlord instructing UK-regulated lead letting agencies on mols.network.',
+      bio: 'Verified UK Residential Landlord instructing UK-regulated lead letting agencies on qinvestments.london.',
       contactEmail: landlordEmail.trim() || firebaseUser?.email || '',
       contactPhone: landlordPhone.trim() || '+44 20 0000 0000',
       registeredOfficeAddress: 'Confidential Landlord Record — UK GDPR Protected',
@@ -606,7 +606,7 @@ export const LandlordsPortal: React.FC = () => {
             <div className="lg:col-span-7 bg-white border-2 border-black p-6 sm:p-7 space-y-4">
               <div className="flex items-center justify-between gap-2 border-b-2 border-slate-200 pb-3">
                 <h3 className="font-display text-2xl font-bold text-black">
-                  Why landlords register on mols.network
+                  Why landlords register on qinvestments.london
                 </h3>
                 <FileCheck2 className="w-6 h-6 text-[#1D70B8] shrink-0" />
               </div>

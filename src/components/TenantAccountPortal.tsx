@@ -614,7 +614,7 @@ export const TenantAccountPortal: React.FC = () => {
       <section className="bg-white border border-blue-200 rounded-2xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
         <div className="space-y-1.5">
           <p className="text-xs font-semibold uppercase tracking-wider text-blue-700">
-            Tenant Applicant Account · mols.network
+            Tenant Applicant Account · qinvestments.london
           </p>
           <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[#102B4E]">
             {firebaseUser

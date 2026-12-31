@@ -2,7 +2,7 @@
   "entities": {
     "AgencyProfile": {
       "title": "AgencyProfile",
-      "description": "Public and co-broking business profile for a registered UK or international letting agency on mols.network. Contains zero personal PII.",
+      "description": "Public and co-broking business profile for a registered UK or international letting agency on qinvestments.london. Contains zero personal PII.",
       "type": "object",
       "properties": {
         "id": { "type": "string", "minLength": 2, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },

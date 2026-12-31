@@ -107,7 +107,7 @@ export const MlsBrandLogo: React.FC<MlsBrandLogoProps> = ({
         <span
           className={`font-display text-xl sm:text-[22px] font-semibold tracking-tight ${titleColor}`}
         >
-          mols.network
+          qinvestments.london
         </span>
         <span
           className={`text-[9.5px] sm:text-[10px] font-sans font-medium uppercase tracking-[0.13em] mt-0.5 ${subtitleColor}`}

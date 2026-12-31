@@ -64,7 +64,7 @@ const REGULATIONS: RegulationCard[] = [
     title: 'Ban on Rental Bidding Wars (£7,500 pcm Cap)',
     badge: 'Transparent Advertised Rent',
     summary:
-      'Listings must state a clear, specific asking rent (capped at £7,500 pcm / £90,000 per year on mols.network to remain within Assured Periodic Tenancy rules). Landlords and agents cannot invite or accept offers above advertised rent.',
+      'Listings must state a clear, specific asking rent (capped at £7,500 pcm / £90,000 per year on qinvestments.london to remain within Assured Periodic Tenancy rules). Landlords and agents cannot invite or accept offers above advertised rent.',
     icon: Ban,
     accentClass: 'bg-indigo-50 text-indigo-700',
   },
@@ -135,7 +135,7 @@ export const RegulationsView: React.FC = () => {
               Assured Periodic Tenancies: No Minimum Term &amp; Tenant Protections
             </h1>
             <p className="text-sm sm:text-base text-blue-100 max-w-2xl leading-relaxed">
-              Every residential listing on <strong>mols.network</strong> follows
+              Every residential listing on <strong>qinvestments.london</strong> follows
               England’s Renters’ Rights Act framework—meaning{' '}
               <strong>no 6-month or 12-month minimum term lock-ins</strong>,
               transparent advertised rents, and clear statutory protections for

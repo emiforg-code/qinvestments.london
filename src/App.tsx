@@ -132,7 +132,7 @@ const AppContent: React.FC = () => {
           <div className="space-y-2">
             <MlsBrandLogo variant="dark" />
             <p className="text-blue-200/85">
-              mols.network — Multiple Open Listing Service · UK residential
+              qinvestments.london — Multiple Open Listing Service · UK residential
               lettings collaboration network for vetted partner agencies.
             </p>
           </div>

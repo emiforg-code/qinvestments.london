@@ -93,7 +93,7 @@ export const RulesCharter: React.FC = () => {
             Seven guardrails for UK agent co-broking
           </h1>
           <p className="text-sm text-slate-600 leading-relaxed max-w-xl">
-            Every property shared across <strong>mols.network</strong> follows a
+            Every property shared across <strong>qinvestments.london</strong> follows a
             clear, timestamped protocol. Agent membership is{' '}
             <strong>first month free, then £50/year + VAT</strong>—giving you
             first-to-list unit priority so whoever uploads a unit first keeps

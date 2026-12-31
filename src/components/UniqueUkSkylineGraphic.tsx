@@ -18,7 +18,7 @@ export const UniqueUkSkylineGraphic: React.FC<UniqueUkSkylineGraphicProps> = ({
           : 'w-full max-w-[340px] h-auto'
       }
       role="img"
-      aria-label="mols.network Multiple Open Listing Service architectural emblem"
+      aria-label="qinvestments.london Multiple Open Listing Service architectural emblem"
     >
       <defs>
         <linearGradient id="skyBlueGrad" x1="0" y1="0" x2="1" y2="1">
@@ -45,7 +45,7 @@ export const UniqueUkSkylineGraphic: React.FC<UniqueUkSkylineGraphicProps> = ({
             fontWeight="600"
             letterSpacing="1.6"
           >
-            mols.network
+            qinvestments.london
           </text>
           <text
             x="160"

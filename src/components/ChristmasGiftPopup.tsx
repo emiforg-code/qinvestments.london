@@ -282,7 +282,7 @@ export const ChristmasGiftPopup: React.FC<ChristmasGiftPopupProps> = ({
           {/* Minimal Top Controls */}
           <div className="relative z-10 p-4 pr-14 md:pr-4 pb-8 bg-gradient-to-b from-[#09182E]/80 via-[#09182E]/25 to-transparent flex items-center justify-between gap-2">
             <span className="text-xs font-semibold tracking-wide text-white/95">
-              mols.network
+              qinvestments.london
             </span>
 
             <div className="flex items-center gap-1.5">
@@ -386,7 +386,7 @@ export const ChristmasGiftPopup: React.FC<ChristmasGiftPopupProps> = ({
 
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
               List your rental on{' '}
-              <span className="font-semibold text-[#102B4E]">mols.network</span>,
+              <span className="font-semibold text-[#102B4E]">qinvestments.london</span>,
               set the fee you’ll pay a cooperating agent, and work together to let
               it.
             </p>
@@ -395,7 +395,7 @@ export const ChristmasGiftPopup: React.FC<ChristmasGiftPopupProps> = ({
               <div className="p-5 rounded-xl bg-[#F4F7FB] border border-blue-200 space-y-3">
                 <div className="flex items-center gap-2 text-emerald-700 font-semibold text-sm">
                   <Check className="w-4 h-4 shrink-0" />
-                  <span>Thank you — sent to the mols.network team</span>
+                  <span>Thank you — sent to the qinvestments.london team</span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   <strong className="text-[#102B4E]">

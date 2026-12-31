@@ -655,7 +655,7 @@ export const NetworkProvider: React.FC<{ children: React.ReactNode }> = ({
         );
       } else if (msg.includes('unauthorized-domain')) {
         setAuthError(
-          'This domain is not yet authorised in Firebase Authentication. Add your custom domain (mols.network) in Firebase Console → Authentication → Settings → Authorised domains.'
+          'This domain is not yet authorised in Firebase Authentication. Add your custom domain (qinvestments.london) in Firebase Console → Authentication → Settings → Authorised domains.'
         );
       } else if (msg.includes('operation-not-supported-in-this-environment')) {
         setAuthError(

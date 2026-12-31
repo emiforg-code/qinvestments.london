@@ -357,7 +357,7 @@ export const AdviceGuidesView: React.FC = () => {
           <div className="lg:col-span-7 space-y-4">
             <div className="inline-flex items-center gap-2 text-xs tracking-[0.14em] uppercase text-sky-200 font-semibold">
               <BookOpen className="w-4 h-4" />
-              <span>mols.network Editorial · UK Renting &amp; Landlord Desk</span>
+              <span>qinvestments.london Editorial · UK Renting &amp; Landlord Desk</span>
             </div>
             <h1 className="font-display text-3xl sm:text-5xl font-medium text-white leading-[1.08] [text-wrap:balance]">
               Practical guides for UK renters, families &amp; landlords
