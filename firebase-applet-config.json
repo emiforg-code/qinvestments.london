@@ -1,12 +1,12 @@
 {
-  "projectId": "YOUR_FIREBASE_PROJECT_ID",
-  "appId": "YOUR_FIREBASE_APP_ID",
-  "apiKey": "YOUR_FIREBASE_API_KEY",
-  "authDomain": "YOUR_FIREBASE_PROJECT_ID.firebaseapp.com",
-  "firestoreDatabaseId": "YOUR_FIRESTORE_DATABASE_ID",
-  "storageBucket": "YOUR_FIREBASE_PROJECT_ID.firebasestorage.app",
-  "messagingSenderId": "YOUR_FIREBASE_MESSAGING_SENDER_ID",
-  "measurementId": "YOUR_FIREBASE_MEASUREMENT_ID",
-  "oAuthClientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
-  "recaptchaSiteKey": "YOUR_RECAPTCHA_SITE_KEY"
+  "projectId": "banded-env-4drm3",
+  "appId": "1:681019474868:web:57101f064ddf573fafa8e1",
+  "apiKey": "AIzaSyC0I2VEnEJ1nMVmq3nUbER9poxMhkKhqWo",
+  "authDomain": "banded-env-4drm3.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-qinvestmentsinte-1463499e-c627-429a-865b-dd878538b577",
+  "storageBucket": "banded-env-4drm3.firebasestorage.app",
+  "messagingSenderId": "681019474868",
+  "measurementId": "",
+  "oAuthClientId": "681019474868-j0krovv2it4185gtafhn6aa0t0b8n6n5.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
 }
