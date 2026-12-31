@@ -1,5 +1,6 @@
 import {
   collection,
+  deleteField,
   doc,
   getDoc,
   getDocs,
@@ -121,10 +122,7 @@ function mapDocToListing(id: string, data: Record<string, unknown>): PropertyLis
     proposedSplitIntroducing: Number(data.proposedSplitIntroducing ?? 50),
     publicListed: Boolean(data.publicListed),
     adminStatus: (data.adminStatus as AdminListingStatus) ?? 'Pending Review',
-    landlordProtectedNote: String(
-      data.landlordProtectedNote ??
-        'Protected — held solely by lead listing agency.'
-    ),
+    landlordProtectedNote: 'Protected — held solely by lead listing agency.',
     createdAt: toIso(data.createdAt),
     lat: typeof data.lat === 'number' ? data.lat : undefined,
     lng: typeof data.lng === 'number' ? data.lng : undefined,
@@ -529,8 +527,6 @@ export async function createListingInFirestore(
     proposedSplitIntroducing: splitIntroducing,
     publicListed: Boolean(input.publicListed),
     adminStatus,
-    landlordProtectedNote:
-      'Confidential landlord mandate held exclusively by the lead listing agency.',
     createdAt: serverTimestamp(),
     updatedAt: serverTimestamp(),
   };
@@ -633,10 +629,34 @@ export async function updateListingInFirestore(
     if (typeof updates.publicListed === 'boolean') {
       clean.publicListed = updates.publicListed;
     }
+    clean.landlordProtectedNote = deleteField();
 
-    await updateDoc(doc(db, 'listings', listingId), clean);
+    const batch = writeBatch(db);
+    batch.update(doc(db, 'listings', listingId), clean);
+    if (typeof updates.landlordProtectedNote === 'string') {
+      batch.set(doc(db, 'listings', listingId, 'private', 'landlord'), {
+        ownerUid: updates.listingAgentId,
+        landlordProtectedNote: clip(updates.landlordProtectedNote, 500),
+        updatedAt: serverTimestamp(),
+      });
+    }
+    await batch.commit();
   } catch (error) {
     handleFirestoreError(error, OperationType.UPDATE, path);
+  }
+}
+
+export async function fetchListingPrivateNoteFromFirestore(
+  listingId: string
+): Promise<string | null> {
+  const path = `listings/${listingId}/private/landlord`;
+  try {
+    const snapshot = await getDoc(doc(db, 'listings', listingId, 'private', 'landlord'));
+    return snapshot.exists()
+      ? String(snapshot.data().landlordProtectedNote ?? '')
+      : null;
+  } catch (error) {
+    handleFirestoreError(error, OperationType.GET, path);
   }
 }
 

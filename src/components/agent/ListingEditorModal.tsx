@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Lock, X } from 'lucide-react';
 import { useNetwork } from '../../context/NetworkContext';
 import { AgentId, PropertyListing, PropertyType, SharingScope } from '../../types';
@@ -10,6 +10,7 @@ import {
   getStatutoryDepositCapWeeks,
   MAX_ADVERTISED_RENT_PCM,
 } from '../../utils/tenancyLaws';
+import { fetchListingPrivateNoteFromFirestore } from '../../services/firestoreAgents';
 
 interface ListingEditorModalProps {
   existingListing?: PropertyListing;
@@ -123,6 +124,27 @@ export const ListingEditorModal: React.FC<ListingEditorModalProps> = ({
 
   const [saving, setSaving] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!existingListing?.isCloudPersisted) return;
+
+    let active = true;
+    void fetchListingPrivateNoteFromFirestore(existingListing.id)
+      .then((note) => {
+        if (active && note !== null) setLandlordProtectedNote(note);
+      })
+      .catch((error: unknown) => {
+        if (active) {
+          setSubmitError(
+            error instanceof Error ? error.message : 'Unable to load private landlord note.'
+          );
+        }
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [existingListing?.id, existingListing?.isCloudPersisted]);
 
   const duplicateUnit = findDuplicateUnitListing(
     properties,

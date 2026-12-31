@@ -160,7 +160,7 @@ service cloud.firestore {
           'listingAgentId', 'sharingScope', 'selectedPartnerIds',
           'sharingPermissionGranted', 'proposedSplitListing',
           'proposedSplitIntroducing', 'publicListed', 'adminStatus',
-          'landlordProtectedNote', 'createdAt', 'updatedAt'
+          'createdAt', 'updatedAt'
         ])
         && data.keys().hasOnly([
           'id', 'ownerUid', 'reference', 'title', 'addressLine', 'area', 'city',
@@ -170,7 +170,7 @@ service cloud.firestore {
           'listingAgentId', 'sharingScope', 'selectedPartnerIds',
           'sharingPermissionGranted', 'proposedSplitListing',
           'proposedSplitIntroducing', 'publicListed', 'adminStatus',
-          'landlordProtectedNote', 'lat', 'lng', 'sourceUrl',
+          'lat', 'lng', 'sourceUrl',
           'createdAt', 'updatedAt'
         ])
         && isValidId(data.id)
@@ -208,7 +208,6 @@ service cloud.firestore {
         && (data.proposedSplitListing + data.proposedSplitIntroducing) == 100
         && data.publicListed is bool
         && data.adminStatus in ['Verified', 'Pending Review', 'Flagged']
-        && isValidStr(data.landlordProtectedNote, 0, 200)
         && (!('lat' in data) || (data.lat is number && data.lat >= 49 && data.lat <= 61))
         && (!('lng' in data) || (data.lng is number && data.lng >= -9 && data.lng <= 3))
         && (!('sourceUrl' in data) || isValidStr(data.sourceUrl, 0, 300))
@@ -421,7 +420,11 @@ service cloud.firestore {
     // Collection Rules
     // -------------------------------------------------------------------------
     match /agencies/{agencyId} {
-      allow get: if isValidId(agencyId);
+      allow get: if isValidId(agencyId) && (
+        existing().status in ['Approved', 'Under Review']
+        || isAdmin()
+        || (isSignedIn() && existing().ownerUid == request.auth.uid)
+      );
       allow list: if existing().status in ['Approved', 'Under Review']
         || isAdmin()
         || (isSignedIn() && existing().ownerUid == request.auth.uid);
@@ -496,20 +499,26 @@ service cloud.firestore {
 
     match /listings/{listingId} {
       allow get: if isValidId(listingId) && (
-        (existing().publicListed == true && existing().adminStatus == 'Verified')
-        || (isSignedIn() && (
+        (isSignedIn() && (
           existing().ownerUid == request.auth.uid
           || isAdmin()
-          || (existing().sharingPermissionGranted == true && existing().sharingScope == 'Open Network')
-          || (existing().sharingPermissionGranted == true && existing().sharingScope == 'Selected Partners' && request.auth.uid in existing().selectedPartnerIds)
+        ))
+        || (!existing().keys().hasAny(['landlordProtectedNote']) && (
+          (existing().publicListed == true && existing().adminStatus == 'Verified')
+          || (isSignedIn() && (
+            (existing().sharingPermissionGranted == true && existing().sharingScope == 'Open Network')
+            || (existing().sharingPermissionGranted == true && existing().sharingScope == 'Selected Partners' && request.auth.uid in existing().selectedPartnerIds)
+          ))
         ))
       );
 
-      allow list: if (existing().publicListed == true && existing().adminStatus == 'Verified')
-        || (isSignedIn() && (
+      allow list: if (isSignedIn() && (
           existing().ownerUid == request.auth.uid
           || isAdmin()
-          || (existing().sharingPermissionGranted == true && existing().sharingScope == 'Open Network')
+        ))
+        || (!existing().keys().hasAny(['landlordProtectedNote']) && (
+          (existing().publicListed == true && existing().adminStatus == 'Verified')
+          || (isSignedIn() && existing().sharingPermissionGranted == true && existing().sharingScope == 'Open Network')
         ));
 
       allow create: if isVerifiedUser()
@@ -543,7 +552,8 @@ service cloud.firestore {
               'epcRating', 'councilTaxBand', 'availableFrom', 'imageUrl',
               'description', 'features', 'sharingScope', 'selectedPartnerIds',
               'sharingPermissionGranted', 'proposedSplitListing',
-              'proposedSplitIntroducing', 'publicListed', 'landlordProtectedNote',
+              'proposedSplitIntroducing', 'publicListed',
+              'landlordProtectedNote',
               'lat', 'lng', 'sourceUrl', 'updatedAt'
             ])
           )
